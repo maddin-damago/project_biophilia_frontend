@@ -3,7 +3,7 @@ import Header from "../components/Header";
 
 export default function RootLayout() {
   return (
-    <div className="w-full min-h-screen bg-green-400">
+    <div className="w-full min-h-screen bg-emerald-50">
       <div className="h-auto grid">
         <Header />
         {/* This is where the page content will swap out */}
