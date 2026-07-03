@@ -65,28 +65,29 @@ export default function Results() {
     );
   }
   return (
-    <div className="grid max-w-6xl mx-auto shadow-xl rounded-lg bg-white p-8">
-      <div className="text-green-900">
+    <div className="grid max-w-6xl mx-auto shadow-xl rounded-lg bg-taupe-50 p-8">
+      <div className="text-mist-700">
         <h3 className="text-xl font-bold mb-4">
           Basierend auf Deinen Eingaben und den aktuellen Wetterdaten, haben wir folgende Empfehlungen für Dich:
         </h3>
-        <div className="p-4 my-4 space-y-2 text-left text-lg bg-white">
+        <div className="p-4 my-4 space-y-2 text-left text-lg">
           <p>
             <strong>Kondition:</strong> {resultData.condition}
           </p>
           <p>
-            <strong>Erklärung:</strong> {resultData.erklaerung}
+            <strong>Einleitung:</strong> {resultData.kraeuter_einleitung}
           </p>
           <p>
-            <strong>Einleitung:</strong> {resultData.kraeuter_einleitung}
+            <strong>Erklärung:</strong> {resultData.erklaerung}
           </p>
 
           {resultData.kraeuter_details.map((kd) => {
             return (
-              <div className="w-4/5 mt-16 flex mx-auto justify-around">
-                <div className="max-w-md">
+              <div className="mt-16 flex mx-auto justify-around">
+                <div className="space-y-2">
                   <p>
-                    <strong>Trivialname:</strong> {kd.trivialName}
+                    {" "}
+                    <strong>Trivialname:</strong> {kd.trivialName}{" "}
                   </p>
                   <p>
                     <strong>Botanischer Name:</strong> {kd.botanischerName}
@@ -117,10 +118,10 @@ export default function Results() {
                       );
                     })}
                   </p>
-                  <p>
+                  <p className="w-4/5">
                     <strong>Vorkommen:</strong> {kd.vorkommen}
                   </p>
-                  <p>
+                  <p className="w-4/5">
                     <strong>Heilwirkung:</strong> {kd.heilwirkung}
                   </p>
                 </div>

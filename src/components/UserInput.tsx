@@ -61,7 +61,7 @@ export default function UserInput() {
   return (
     <div className="max-w-2xl p-12 my-4 mx-auto bg-slate-50 border rounded-xl shadow-xs border-stone-200">
       <div className="flex-row justify-center mx-auto max-w-lg">
-        <h2 className="mb-6 font-nature-light font-bold text-2xl text-emerald-900">Wie erging es Dir heute?</h2>
+        <h2 className="mb-6 text-2xl text-mist-700">Wie erging es Dir heute?</h2>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           {questions.map((q, index) => (
@@ -94,7 +94,7 @@ export default function UserInput() {
           <button
             type="submit"
             className={`w-full px-4 py-2 mt-4 text-white font-medium transition-colors rounded-lg
-              ${isFormInvalid ? "bg-gray-300" : "bg-emerald-700"} focus:outline-none focus:ring-2 focus:ring-emerald-600
+              ${isFormInvalid ? "bg-gray-300" : "bg-mist-700"} focus:outline-none focus:ring-2 focus:ring-emerald-600
               focus:ring-offset-2`}
             disabled={isFormInvalid}
           >
@@ -103,14 +103,13 @@ export default function UserInput() {
           <div className="mt-1 max-w-lg mx-auto">
             <div className="max-w-lg mt-2 italic text-md mx-auto leading-5">
               <p>
-                <strong className="mr-2">Hinweis:</strong>Der abgefragte Score basiert auf "The World Health
-                Organization-Five Well-Being Index (WHO-5)".
+                <strong className="mr-2">Hinweis:</strong>
+                Dieses Tool ist ein Prototyp, der exemplarisch erste Anwendungsfälle abbildet. Der Fokus liegt derzeit
+                auf der technischen Funktionalität; Die Anwendung hat keinen Anspruch eine therapeutische Behandlung zu
+                ersetzen.
               </p>
-              <p>
-                {" "}
-                Diese App ist ein Portfolioprojekt und hat keinerlei Anspruch auf medizinisch/wissenschafftliche
-                Genauigkeit.
-              </p>
+              <br />{" "}
+              <p>Der abgefragte Score basiert auf "The World Health Organization-Five Well-Being Index (WHO-5)".</p>
             </div>
           </div>
         </form>
