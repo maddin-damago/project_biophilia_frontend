@@ -29,3 +29,5 @@ Frontend for the BioPhiliaFlow App
 3. Install dependencies: ```npm install```
 4. Start the frontend: ```npm run dev```
 5. Use the frontend at ```127.0.0.1:5173```
+
+Find the python backend repository here: https://github.com/maddin-damago/project_biophilia
